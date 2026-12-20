@@ -14,7 +14,7 @@
 | PatchTST | 2023 | ICLR | [笔记](<paper_note/8.%20PatchTST.md>) |
 | TimesNet | 2023 | ICLR | [笔记](<paper_note/9.%20TimesNet.md>) |
 | Crossformer | 2023 | ICLR | [笔记](<paper_note/10.%20Crossformer.md>) |
-| iTransformer | 2024 | ICLR | [笔记](<paper_note/11.%20iTransformer.md>) |
+| iTransformer | 2024 | ICLR | [笔记](<paper_note/11.%20Itransformer.md>) |
 | TimeXer | 2024 | NeurIPS | [笔记](<paper_note/12.%20TimeXer.md>) |
 <strong>时序原生基础模型</strong>
 | TimeGPT-1 | 2023 | arXiv | [笔记](<paper_note/13.%20TimeGPT-1.md>) |
